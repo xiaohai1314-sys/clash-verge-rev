@@ -11,7 +11,7 @@ import {
   FormGroup,
   Typography,
 } from '@mui/material'
-import { useEffect, useState } from 'react'
+import { Fragment, useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 import { EnhancedCard } from '@/components/home/enhanced-card'
@@ -68,7 +68,13 @@ export const AirportTrafficCard = () => {
   const [draftGroups, setDraftGroups] = useState<string[]>([])
   const [resetDialogOpen, setResetDialogOpen] = useState(false)
 
-  const today = traffic.days[airportTrafficDayKey()] ?? { up: 0, down: 0 }
+  const todayKey = airportTrafficDayKey()
+  const today = traffic.days[todayKey] ?? { up: 0, down: 0 }
+  // Past days are already recorded per date; only the display was missing.
+  const history = Object.entries(traffic.days)
+    .filter(([key]) => key !== todayKey)
+    .sort(([a], [b]) => (a < b ? 1 : -1))
+    .slice(0, 7)
   const groupNames = proxyView?.groups.map((group) => group.name) ?? []
 
   const openGroupDialog = () => {
@@ -136,6 +142,22 @@ export const AirportTrafficCard = () => {
             t('home.components.airportTraffic.total'),
             traffic.totalUp,
             traffic.totalDown,
+          )}
+          {history.length > 0 && (
+            <>
+              <Typography
+                variant="caption"
+                color="text.secondary"
+                sx={{ display: 'block', mt: 0.5 }}
+              >
+                {t('home.components.airportTraffic.history')}
+              </Typography>
+              {history.map(([key, day]) => (
+                <Fragment key={key}>
+                  {renderRow(key, day.up, day.down)}
+                </Fragment>
+              ))}
+            </>
           )}
           <Typography variant="caption" color="text.secondary">
             {t('home.components.airportTraffic.selectedCount', {

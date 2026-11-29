@@ -38,6 +38,7 @@
       "title": "机场流量统计",
       "today": "今日",
       "total": "累计",
+      "history": "每日记录",
       "noGroups": "尚未选择机场策略组，暂不统计。选择后只统计经过机场节点的流量。",
       "selectedCount": "已选 {{count}} 个策略组",
       "selectGroups": "选择策略组",

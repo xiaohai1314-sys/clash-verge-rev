@@ -38,6 +38,7 @@
       "title": "Airport Traffic",
       "today": "Today",
       "total": "Total",
+      "history": "Daily history",
       "noGroups": "No airport proxy group selected yet. Once selected, only traffic through airport nodes is counted.",
       "selectedCount": "{{count}} group(s) selected",
       "selectGroups": "Select groups",

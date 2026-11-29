@@ -21,6 +21,10 @@
        scripts-workflow/group_platforms.sh regroups, --check verifies
      HTML comments are stripped by the update dialog's sanitizer and hidden on
      GitHub, so they never reach users. -->
+## v2.6.2
+
+- 新增「机场流量统计」每日记录，展示最近 7 天每日用量
+
 ## v2.6.1
 
 - **Mihomo 内核升级至 v1.19.34**

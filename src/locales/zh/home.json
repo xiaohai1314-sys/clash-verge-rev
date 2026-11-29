@@ -34,6 +34,22 @@
         "disabled": "代理已关闭 — 模式已切为直连，全部流量走本地网络"
       }
     },
+    "airportTraffic": {
+      "title": "机场流量统计",
+      "today": "今日",
+      "total": "累计",
+      "noGroups": "尚未选择机场策略组，暂不统计。选择后只统计经过机场节点的流量。",
+      "selectedCount": "已选 {{count}} 个策略组",
+      "selectGroups": "选择策略组",
+      "dialogTitle": "选择机场策略组",
+      "dialogHint": "只统计出口链经过所选策略组的连接，链式代理经过机场的连接也会计入。",
+      "save": "保存",
+      "cancel": "取消",
+      "reset": "清零",
+      "resetConfirmTitle": "清零统计？",
+      "resetConfirmBody": "今日与累计数据将被清空，所选策略组会保留。",
+      "confirm": "确认"
+    },
     "proxyTun": {
       "status": {
         "systemProxyEnabled": "系统代理已启用，您的应用将通过代理访问网络",

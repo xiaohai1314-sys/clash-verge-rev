@@ -21,7 +21,7 @@
        scripts-workflow/group_platforms.sh regroups, --check verifies
      HTML comments are stripped by the update dialog's sanitizer and hidden on
      GitHub, so they never reach users. -->
-## v2.6.0
+## v2.6.1
 
 - **Mihomo 内核升级至 v1.19.34**
 
@@ -64,6 +64,7 @@
 <summary><strong> ✨ 新增功能 </strong></summary>
 
 - 新增首页「代理总开关」，一键将出站模式切为直连，或恢复关闭前的规则/全局模式
+- 新增首页「机场流量统计」，按所选机场策略组单独累计今日与总流量
 - 移除代理页、首页模式卡与托盘菜单中的直连模式入口，直连仅可通过首页「代理总开关」进入
 - 新增连接页面按网络协议（TCP/UDP）筛选连接
 - 新增从连接详情设置域名、进程或源／目标 IP 规则，支持识别主域、匹配子域、自定义 IP 网段及修改已有规则

@@ -75,6 +75,22 @@ export interface TranslationResources {
     }
     home: {
       components: {
+        airportTraffic: {
+          cancel: string
+          confirm: string
+          dialogHint: string
+          dialogTitle: string
+          noGroups: string
+          reset: string
+          resetConfirmBody: string
+          resetConfirmTitle: string
+          save: string
+          selectedCount: string
+          selectGroups: string
+          title: string
+          today: string
+          total: string
+        }
         clashInfo: {
           fields: {
             coreVersion: string

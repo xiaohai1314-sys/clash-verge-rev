@@ -34,6 +34,22 @@
         "disabled": "Proxy is off — mode is set to direct, so all traffic uses your local network"
       }
     },
+    "airportTraffic": {
+      "title": "Airport Traffic",
+      "today": "Today",
+      "total": "Total",
+      "noGroups": "No airport proxy group selected yet. Once selected, only traffic through airport nodes is counted.",
+      "selectedCount": "{{count}} group(s) selected",
+      "selectGroups": "Select groups",
+      "dialogTitle": "Select airport proxy groups",
+      "dialogHint": "Only connections whose outbound chain passes through a selected group are counted, including chained connections that transit the airport.",
+      "save": "Save",
+      "cancel": "Cancel",
+      "reset": "Reset",
+      "resetConfirmTitle": "Reset statistics?",
+      "resetConfirmBody": "Today's and total counters will be cleared. The selected groups are kept.",
+      "confirm": "Confirm"
+    },
     "proxyTun": {
       "status": {
         "systemProxyEnabled": "System Proxy Enabled",

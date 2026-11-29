@@ -80,6 +80,7 @@ export interface TranslationResources {
           confirm: string
           dialogHint: string
           dialogTitle: string
+          history: string
           noGroups: string
           reset: string
           resetConfirmBody: string

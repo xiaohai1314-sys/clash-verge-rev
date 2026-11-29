@@ -79,6 +79,7 @@ export const translationKeys = [
   'home.components.airportTraffic.title',
   'home.components.airportTraffic.today',
   'home.components.airportTraffic.total',
+  'home.components.airportTraffic.history',
   'home.components.airportTraffic.noGroups',
   'home.components.airportTraffic.selectedCount',
   'home.components.airportTraffic.selectGroups',
